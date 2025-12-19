@@ -1,0 +1,791 @@
+/**
+ * Shader Spiral Carousel PACKAGED v:1.0
+ * Shader Spiral Carousel global CSS.
+ * @author Tibi - FWDesign [https://webdesign-flash.ro/]
+ * Copyright © Since 2006 All Rights Reserved.
+ */
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *	Caption
+ * --------------------------------------------------------------------------------
+ */
+.fwdssc .caption{
+    overflow: visible !important;
+    width: calc(100% - 40px) !important;
+    max-width: 600px !important;
+	box-sizing: content-box !important;
+    text-align: center !important;
+    pointer-events: none !important;
+	padding: 0 0 20px 0 !important;
+	margin: 0 0 0 0 !important;
+
+}
+
+.fwdssc .caption a {
+    text-decoration: underline;
+    font-size: 600 ;
+    text-decoration: none;
+    pointer-events: auto;
+    background-image: linear-gradient(#eb1919 calc(100% - 1px), #eb1919 1px) !important;
+    background-position: 0 calc(100% + 1px);
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    transition: background-size 0.6s cubic-bezier(0.215, 0.61, 0.355, 1), color 0.3s ease-out, background-color 0.3s ease-out,border-color 0.3s ease-out;
+    border-bottom: 1px solid rgba(235, 25, 25, .4);
+    color: #eb1919;
+}
+
+.fwdssc .caption a:hover {
+    background-size: 100% 1px;
+}
+
+.fwdssc .caption-title{
+    font: 900 32px 'Montserrat', sans-serif !important;
+    line-height: 124% !important;
+	margin: -5px 0 -5px 0;
+    padding: 27px 0 0 0;
+    color: #111;
+}
+
+.fwdssc .caption-desc{
+    font: 400 16px 'Montserrat', sans-serif !important;
+	line-height: 146% !important;
+	margin: 18px auto 0;
+    color: #111;
+}
+
+@media screen and (max-width: 1200px){
+	.fwdssc .caption-title{
+		padding: 20px 0 0 0;
+	}
+
+}
+
+@media screen and (max-width: 600px){
+	.fwdssc .caption-title{
+		font-size: 30px !important;
+		margin: 0 0 0 0;
+		padding: 0 0 0 0;
+	}
+
+	.fwdssc .caption-desc{
+		font-size: 14px !important;
+		margin: 10px 0 0 0;
+	}
+}
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *	General
+ * --------------------------------------------------------------------------------
+ */
+.fwdssc-error-window{
+    background: #FFF !important;
+}
+
+.fwdssc-error-window-text{
+    padding: 7px 21px 9px 23px !important;
+    color: #000;
+}
+
+.fwdsscicon-error{
+    position: relative !important;
+    top: 5px !important;
+    left: -5px !important;
+    margin: 0 1px 0 0;
+    color: #F00;
+}
+
+.fwdsscicon-error:before{
+    font-size: 26px;
+}
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *	Error window
+ * --------------------------------------------------------------------------------
+ */
+.fwdssc-error-window{
+    background: #FFF !important;
+}
+
+.fwdssc-error-window-text{
+    font-size: 16px !important;
+    padding: 7px 21px 9px 23px !important;
+    color: #000;
+}
+
+.fwdssc-error{
+    position: relative !important;
+    top: 5px !important;
+    left: -5px !important;
+    margin: 0 1px 0 0;
+    color: #F00;
+}
+
+.fwdssc-error:before{
+    font-size: 26px;
+}
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *  LIGHTBOX VIDEO PLAYER
+ * --------------------------------------------------------------------------------
+ */
+.fwdssc-rl .EVPSubtitle,
+.fwdssc .EVPSubtitle{
+	font: 700 22px 'Montserrat', sans-serif !important;
+	text-align:center !important;
+	color:#FFFFFF !important;
+	max-width: none !important;
+	text-shadow: 0px 0px 1px #000000 !important;
+	line-height:28px !important;
+	margin:0 20px 20px !important;
+	padding: 0px !important;
+}
+
+.fwdssc-rl .EVPSubtitle.phone,
+.fwdssc .EVPSubtitle.phone{
+	font-size: 16px !important;
+	line-height: 20px !important;
+	margin: 0 10px 10px !important;
+}
+
+.fwdssc-rl .EVPSubtitle.large,
+.fwdssc .EVPSubtitle.large{
+	font-size: 28px !important;
+	line-height: 38px !important;
+	margin: 0 20px 20px !important;
+}
+
+.fwdssc-rl .fwdevp-autoplay-text,
+.fwdssc .fwdevp-autoplay-text{
+	font: 500 12px Roboto, Arial !important;
+	top: 12px !important;
+	left: 12px !important;
+	border-radius: 14px;
+	line-height: 14px !important;
+	padding: 6px 23px 6px 18px !important;
+	background-color: rgba(0, 0, 0, 0.4);
+	color: #FFFFFF;
+	transition: background-color .3s ease-out, color .3s ease-out;
+}
+
+.fwdssc-rl .fwdevp-autoplay-text:hover,
+.fwdssc .fwdevp-autoplay-text:hover{
+	color: #000;
+	background-color: rgba(255, 255, 255, 1);
+}
+
+
+.fwdssc-rl .fwdevp-autoplay-text:hover svg path,
+.fwdssc .fwdevp-autoplay-text:hover svg path{
+	fill: #111;
+}
+
+.fwdssc-rl .fwdevp-time,
+.fwdssc-rl .fwdevp-qaulity-button,
+.fwdssc .fwdevp-time,
+.fwdssc .fwdevp-qaulity-button{
+	font: 400 13px  Arial !important;
+}
+
+.fwdssc-rl .fwdevp-autoplay-text svg,
+.fwdssc .fwdevp-autoplay-text svg{
+    transform: translate(6px, 2px);
+}
+
+.fwdssc-rl .fwdevp-autoplay-text svg path,
+.fwdssc .fwdevp-autoplay-text svg path{
+	transition: all .3s ease-out;
+	fill: #FFFFFF;
+}
+
+.fwdssc-rl .EVP-tooltip-text,
+.fwdssc .EVP-tooltip-text{
+	font: 400 12px Arial !important;
+	padding: 5px 8px 5px !important;
+}
+
+
+.fwdssc-rl .fwdevp-thubnails-preview-text,
+.fwdssc .fwdevp-thubnails-preview-text{
+	font: 400 13px Arial !important;
+	padding: 5px 8px 4px !important;
+}
+
+.fwdssc-rl .fwdevp-skip,
+.fwdssc-rl .fwdevp-ads,
+.fwdssc .fwdevp-skip,
+.fwdssc .fwdevp-ads{
+	font-family: Arial !important;
+}
+
+
+.fwdssc-rl .fwdevp-password-title,
+.fwdssc-rl .fwdevp-password-label,
+.fwdssc-rl .fwdevp-password-input,
+.fwdssc .fwdevp-password-title,
+.fwdssc .fwdevp-password-label,
+.fwdssc .fwdevp-password-input{
+	font-family: Arial !important;
+	height: auto !important;
+}
+
+
+/* Video player vector skin. */
+.fwdssc .EVPMainButtonsNormalState,
+.fwdssc-rl .EVPMainButtonsNormalState{
+	overflow: visible !important;
+	font-size: 26px !important;
+	color:#999 !important;
+}
+
+.fwdssc .EVPMainButtonsSelectedState,	
+.fwdssc-rl .EVPMainButtonsSelectedState{	
+	overflow: visible !important;
+	font-size:26px !important;
+	color:#FFF !important;
+}
+
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-play,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-play,
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-pause,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-pause,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-play,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-play,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-pause,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-pause{
+	position: relative;
+	left: 0;
+	top: 1px;
+}
+
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-sound,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-sound,
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-sound-off,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-sound-off,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-sound,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-sound,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-sound-off,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-sound-off{
+	position: relative;
+	left: 0;
+	top: 2px;
+}
+
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-cast,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-cast,
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-fullscreen,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-fullscreen,
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-sound-normalscreen,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-sound-normalscreen,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-cast,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-cast,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-fullscreen,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-fullscreen,
+.fwdssc-rl .EVPMainButtonsNormalState .fwdssc-icon-sound-normalscreen,
+.fwdssc-rl .EVPMainButtonsSelectedState .fwdssc-icon-sound-normalscreen{
+	position: relative;
+	top: 1px;
+}
+
+.fwdssc .table-fwdevp-button,
+.fwdssc-rl .table-fwdevp-button{ 
+	displayType: table;
+	position: absolute;
+	width: 100%;
+	height: 100%;
+}
+
+.fwdssc .EVPMainButtonsNormalState .fwdssc-icon-fullscreen,
+.fwdssc .EVPMainButtonsSelectedState .fwdssc-icon-fullscreen{
+	left: 0;
+}
+
+.fwdssc .table-cell-fwdevp-button,
+.fwdssc-rl .table-cell-fwdevp-button{
+	position: static !important;
+	displayType: table-cell;
+	width: 100%;
+	height: 100%;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.fwdssc .EVPLargePlayButtonNormalState,
+.fwdssc-rl .EVPLargePlayButtonNormalState{
+	position: absolute;
+	font-size: 36px;
+	width: 64px;
+	height: 64px;
+	cursor: pointer;
+	background-color: rgba(0,0,0,.4);
+	color:#BBB9BA;
+}
+
+.fwdssc .EVPLargePlayButtonNormalState{
+	background-color: rgba(0,0,0,.4) !important;
+	transition: all .25s ease-out !important;
+}
+
+.fwdssc .EVPLargePlayButtonNormalState.selected{
+	background-color: rgba(0,0,0,.6) !important;
+	color: #FFF
+}
+
+.fwdssc .EVPLargePlayButtonNormalState .table-cell-fwdevp-button,
+.fwdssc-rl .EVPLargePlayButtonNormalState .table-cell-fwdevp-button,
+.fwdssc .EVPLargePlayButtonSelectedState .table-cell-fwdevp-button,
+.fwdssc-rl .EVPLargePlayButtonSelectedState .table-cell-fwdevp-button{
+	padding: 1px 0 0 !important;
+}
+
+.fwdssc-rl .EVPLargePlayButtonSelectedState{
+	position: absolute;
+	font-size: 36px;
+	width: 64px;
+	height: 64px;
+	cursor: pointer;
+	background-color: rgba(0,0,0,.6);
+	color: #FFF;
+}
+
+.fwdssc .EVPLargePlayButtonSelectedState .table-cell-fwdevp-button,
+.fwdssc-rl .EVPLargePlayButtonSelectedState .table-cell-fwdevp-button{
+	padding:2px 0 0;
+}
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *	LIGHTBOX
+ * --------------------------------------------------------------------------------
+ */
+
+ /* Counter. */
+.fwdssc-rl-counter .text{
+	font: 400 14px Arial;
+	color: #B9B9B9;
+	padding: 9px 9px !important;
+	background-color: rgba(0,0,0,.4) !important;
+}
+
+.fwdssc-rl-counter.in .text{
+	text-align: center;
+	padding: 9px 8px !important;
+	transform-origin: top left;
+	transform: rotate(90deg) !important;
+	background-color:transparent !important;
+}
+
+ /* Caption. */
+.fwdssc-rl-caption{
+	text-align: center;
+}
+
+.fwdssc-rl-caption .fwdrl-title{
+	font: 700 18px 'Montserrat', sans-serif !important;
+	line-height: 21px;
+	margin: 21px 20px 0;
+	color: #FFFFFF;
+}
+
+.fwdssc-rl-caption .fwdrl-desc{
+	font: 400 14px 'Montserrat', sans-serif !important;
+	font-style: italic;
+	line-height: 19px;
+	margin: 5px 20px 0;
+	color: #E9E9E9;
+}
+
+.fwdssc-rl-caption .fwdrl-desc strong{
+	color: #FFFFFF !important;
+}
+
+.fwdssc-rl-caption .fwdrl-desc a{
+	text-decoration: none;
+    background-image: linear-gradient(#E9E9E9 calc(100% - 2px), #E9E9E9 1px);
+    background-position: 0 calc(100% + 1px);
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    transition: background-size 0.6s cubic-bezier(0.215, 0.61, 0.355, 1), color 0.3s ease-out, background 0.3s ease-out, border-color 0.3s ease-out;
+  	border-bottom: 1px solid rgba(233, 233, 233, 0.4);
+    color: #E9E9E9;
+}
+
+.fwdssc-rl-caption .fwdrl-desc a:hover{
+    background-size: 100% 1px;
+    color: #FFFFFF;
+}
+
+
+/* Caption bottom out. */
+.fwdssc-rl-caption.out .fwdrl-title{
+	margin: 21px 0 0;
+}
+
+.fwdssc-rl-caption.out .fwdrl-desc{
+	margin: 5px 0 0;
+}
+
+@media screen and (max-width: 600px){
+	.fwdssc-rl-caption.out .fwdrl-title{
+		margin: 21px 10px 0;
+	}
+
+	.fwdssc-rl-caption.out .fwdrl-desc{
+		margin: 5px 10px 0;
+	}
+}
+
+
+/* Caption top/bottom in. */
+.fwdssc-rl-caption.bottomin .background,
+.fwdssc-rl-caption.topin .background{
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0) 8.85%, rgba(0, 0, 0, 0.171875) 38.54%, rgba(0, 0, 0, 0.510026) 68.75%, #000000 100%);
+	opacity: 0.6;
+}
+
+.fwdssc-rl-caption.topin .background{
+	transform: rotate(180deg);
+}
+
+.fwdssc-rl-caption.bottomin .fwdrl-title{
+	margin-top: 50px;
+}
+
+.fwdssc-rl-caption.bottomin .fwdrl-desc{
+	margin-bottom: 28px;
+}
+
+.fwdssc-rl-caption.bottomin.small-screen .fwdrl-title{
+	margin: 50px 10px 0;
+}
+
+.fwdssc-rl-caption.bottomin.small-screen .fwdrl-desc{
+	margin: 5px 10px 15px;
+}
+
+.fwdssc-rl-caption.topin .fwdrl-title{
+	margin-top: 29px;
+}
+
+.fwdssc-rl-caption.topin .fwdrl-desc{
+	margin-bottom: 50px;
+}
+
+.fwdssc-rl-caption.topin.small-screen .fwdrl-title{
+	margin: 15px 10px 0;
+}
+
+.fwdssc-rl-caption.topin.small-screen .fwdrl-desc{
+	margin: 5px 10px 50px;
+}
+
+
+/* Share buttons. */
+.fwdssc-rl-share{
+	width: 164px;
+	border-radius: 2px;
+	/* This is set by default in the settings, uncomment it to use it. */
+	/*background-color: #FFFFFF !important;*/ 
+}
+
+.fwdssc-rl-share .fwdssc-rl-pointer{
+	/* This is set by default in the settings, uncomment it to use it. */
+	/*background-color: #FFFFFF !important;*/
+}
+
+.fwdssc-rl-share .fwdssc-rl-text{
+	font: 700 22px 'Montserrat', sans-serif !important;
+	text-align: center;
+	border-bottom: 1px solid #E3E3E3 !important;
+	padding: 13px 0 10px !important;
+	color: #1E1E1E;
+}
+
+.fwdssc-rl-share .fwdssc-rl-buttons-holder{
+	padding: 15px 18px 2px !important;
+}
+
+.fwdssc-rl-share .fwdssc-rl-share-button{
+	margin: 0 16px 10px 0 !important;
+}
+
+.fwdssc-rl-share .fwdssc-rl-share-button:nth-child(3n){
+	margin-right: 0 !important;
+}
+
+
+/* HTML content form. */
+.fwdrl-html-content{
+	overflow: auto;
+	height: 100%;
+	text-align: center;
+	background: #FFF;
+}
+
+.fwdrl-html-content img{
+	margin: 50px auto 0 ;
+}
+
+.fwdrl-html-content h1{
+	font: 500 33px Roboto, Arial !important;
+	line-height: 39px;
+	max-width: 300px;
+	margin: 20px auto 0;
+	color: #111;
+}
+
+.fwdrl-html-content p{
+	font: 300 14px Roboto, Arial !important;
+	line-height: 24px !important;
+	margin: 16px 20px 30px;
+}
+
+.fwdrl-html-content input{
+	font: 300 14px Roboto, Arial !important;
+	width: 100%;
+	max-width: 274px;
+	border: 1px solid #FFF;
+	padding: 18px 30px;
+	background: #F5F5F5;
+}
+
+.fwdrl-html-content input:focus {
+    outline: none !important;
+    border: 1px solid #111;
+}
+
+.fwdrl-html-content h4{
+	font: 700 14px Roboto, Arial !important;
+	cursor: pointer;
+	width: 100%;
+	max-width: 274px;
+	margin: 11px auto 0;
+	padding: 18px 30px;
+	background: #570AB8;
+	color: #FFF;
+	transition: all .25s ease-out;
+}
+
+.fwdrl-html-content h4:hover{
+	background: #6B13DA;
+	color: #FFF;
+}
+
+
+/* Lightbox vector skin.*/
+.fwdssc-rl-button{
+	position: relative !important;
+	width: 32px;
+	height: 32px;
+	font-size: 23px;
+	background-color:rgba(0,0,0,.4);
+	color:#B9B9B9;
+	transition: all .25s ease-out;
+}
+
+.fwdssc-rl-button .fwdssc-icon{
+ 	position: absolute;
+}
+
+.fwdssc-rl-button.selected{
+	background-color:rgba(0,0,0,.6) ;
+	color:#FFF;
+}
+
+.fwdssc-icon-close{
+	left: 4px;
+	top: 4px;
+}
+
+.fwdssc-icon-play,
+.fwdssc-icon-pause{
+	left: 5px;
+	top: 4px;
+}
+
+.fwdssc-icon-zoomin,
+.fwdssc-icon-zoomout{
+	left: 4px;
+	top: 4px;
+}
+
+.fwdssc-icon-fullscreen,
+.fwdssc-icon-normalscreen{
+	left: 4px;
+	top: 4px;
+}
+
+.fwdssc-icon-share{
+	left: 5px;
+	top: 4px;
+}
+
+.fwdssc-icon-next{
+	left: 6px;
+	top: 4px;
+}
+
+.fwdssc-icon-prev{
+	left: 4px;
+	top: 4px;
+}
+
+.fwdssc-rl-share-button .fwdssc-rl-button{
+	background-color: transparent;
+	color: #000;
+}
+
+.fwdssc-rl-share-button .fwdssc-rl-button.selected{
+	background-color: transparent;
+	color: #FFF;
+}
+
+.fwdssc-icon-facebook{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.facebook.selected{
+	background-color: #1877F2;
+}
+
+.fwdssc-icon-twitter{
+	top: 4px;
+	left: 5px;
+}
+
+.fwdssc-rl-button.twitter.selected{
+	background-color: #1DA1F3;
+}
+
+.fwdssc-icon-linkedin{
+	top: 4px;
+	left: 5px;
+}
+
+.fwdssc-rl-button.linkedin.selected{
+	background-color: #0A66C2;
+}
+
+.fwdssc-icon-tumblr{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.tumblr.selected{
+	background-color: #FF8A00;
+}
+
+.fwdssc-icon-pinterest{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.pinterest.selected{
+	background-color: #FF8A00;
+}
+
+.fwdssc-icon-reddit{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.reddit.selected{
+	background-color: #F74300;
+}
+
+.fwdssc-icon-buffer{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.buffer.selected{
+	background-color: #2C4BFF;
+}
+
+.fwdssc-icon-digg{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.digg.selected{
+	background-color: #2066A3;
+}
+
+.fwdssc-icon-blogger{
+	top: 4px;
+	left: 4px;
+}
+
+.fwdssc-rl-button.blogger.selected{
+	background-color: #F74300;
+}
+
+
+/** 
+ * --------------------------------------------------------------------------------
+ *	GUI
+ * --------------------------------------------------------------------------------
+ */
+.dg.main.a{
+    z-index: 9999;
+    margin:0;
+}
+
+.dg.main.a.closed{
+ 
+}
+
+.dg.main.a.opened{
+  
+}
+
+.dg .c{
+    width: 50% !important;
+}
+
+.dg .property-name{
+    width: 50% !important;
+}
+
+.dg.main.a .carousel{
+    width: 71%;
+    margin-left:0;
+}
+
+.dg.main.a .has-carousel input[type=text]{
+    width: 24% !important;
+    padding: 2px !important;
+}
+
+.dg.main.a .cr.color input[type=text]{
+    padding: 2px 0;
+}
+
+.dg .close-button{
+    width: 100% !important;
+}
+
+.dg > ul{
+    height: auto !important;
+}
+
+/* Stats. */
+.fwdssc-imafe-manager > div{
+    position: absolute !important;
+}
+
+@media screen and (max-width: 1200px){
+	.dg.main{
+		display: none !important
+	}
+}
