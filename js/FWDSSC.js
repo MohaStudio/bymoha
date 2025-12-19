@@ -3,6 +3,7 @@
  * Shader Spiral Carousel.
  * @author Tibi - FWDesign [https://webdesign-flash.ro/]
  * Copyright © Since 2006 All Rights Reserved.
+ */
 
 import FWDSSCDisplayObject from "./FWDSSCDisplayObject";
 import FWDSSCEventDispather from "./FWDSSCEventDispather";
